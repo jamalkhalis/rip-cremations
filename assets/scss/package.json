@@ -1,0 +1,18 @@
+{
+	"name": "tigmatemplate",
+	"version": "1.0.0",
+	"description": "A powerful SCSS toolkit for compiling styles using Bootstrap's SCSS framework and incorporating custom modifications for enhanced responsive design and the user experience.",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"dev": "sass --watch main.scss:../css/main.css --no-source-map",
+		"build": "sass --watch main.scss:../css/main.min.css --style compressed --no-source-map"
+	},
+	"author": "Tigma Template",
+	"license": "Proprietary",
+	"dependencies": {
+		"bootstrap": "^5.3.8"
+	},
+	"devDependencies": {
+		"sass": "^1.77.7"
+	}
+}

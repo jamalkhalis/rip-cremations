@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+<head>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <!-- Update the 'content' attribute to reflect the actual content description -->
+    <meta name="description" content="your_description_goes_here">
+
+    
+    <!-- Modify the 'content' attribute to include appropriate keywords -->
+    <meta name="keywords" content="your_keywords_goes_here">
+
+    
+    <meta name="author" content="">
+    <meta name="generator" content="Bootstrap">
+
+    
+    <!-- Change the text within the <title> tag to match the webpage's content -->
+    <title> your_title_goes_here </title>
+
+
+    <!-- 
+        Set the website's favicon and Apple touch icon using the files in the assets/logo folder. You can change these files to your own icons by replacing them with the same names and sizes.
+
+        Be careful if you change the site.webmanifest file, as you need to update the src attribute of the icons array to match the new path of your icon files. Otherwise, your icons may not display correctly on some devices. Alternatively, you can leave the site.webmanifest file unchanged.
+
+        See the documentation to understand how to make changes and find tools to help you generate those icons.
+    -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/logo/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/logo/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/logo/favicon-16x16.png">
+    <link rel="icon" type="image/x-icon" href="./assets/logo/favicon.ico">
+    <link rel="manifest" href="./assets/logo/site.webmanifest">
+
+
+    <!-- Stylesheet Libraries for Enhanced User Experience -->
+    <!-- AOS: Animate On Scroll Stylesheet -->
+    <link rel="stylesheet" href="./assets/libraries/aos/aos.css">
+    <!-- Main CSS: Compiled Styles Using Bootstrap's SCSS and Custom Modifications -->
+    <link rel="stylesheet" href="./assets/css/main.min.css">
+    <!-- Custom Stylesheet: Additional Styles -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <!-- Update the 'title' and 'description' content below to enhance social sharing -->
+    <meta property="og:title" content="your_title_goes_here">
+    <meta property="og:description" content="your_description_goes_here">
+    <!-- Update with actual absolute image URL like: https://example.com/main.jpg -->
+    <meta property="og:image" content="your_absolute_image_url_goes_here">
+    <!-- Update with the absolute URL of the content like: https://example.com/index.html -->
+    <meta property="og:url" content="your_absolute_content_url_goes_here">
+    <!-- Update with the type of object you’re sharing. (e.g., article, website, etc.) -->
+    <meta property="og:type" content="website">
+    <!-- Defines the content language -->
+    <meta property="og:locale" content="en_US">
+
+
+    <!-- X/Twitter Card Meta Tags for Social Sharing -->
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Update with your X/Twitter handle -->
+    <meta name="twitter:site" content="@yourtwitterhandle"> 
+    <!-- Update the 'title' and 'description' content below to enhance social sharing -->
+    <meta name="twitter:title" content="your_title_goes_here"> 
+    <meta name="twitter:description" content="your_description_goes_here">
+    <!-- Update with actual absolute image URL like: https://example.com/main.jpg -->
+    <meta name="twitter:image" content="your_absolute_image_url_goes_here"> 
+    
+
+    <!-- 
+        The following line specifies the canonical URL for this page.
+        Replace your_canonical_url_goes_here with the actual canonical URL if needed like: https://example.com/index.html
+        Or just remove it!!!!
+    -->
+    <link rel="canonical" href="your_canonical_url_goes_here">
+
+</head>
+<body>
+
+
+    <!-- Loader Wrapper -->
+    <div class="loader-wrapper overflow-hidden d-flex bg-body position-fixed top-0 end-0 bottom-0 start-0 justify-content-center align-items-center transition-all ease-in-out duration-1000 opacity-100 w-100">
+        <div class="d-flex flex-column row-gap-7 align-items-center">
+            <img src="./assets/logo/logo-dark.png" height="50" alt="logo">
+            <div class="spinner-border text-primary-emphasis p-5" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Header Top -->
+    <header class="navigation position-absolute w-100 mt-3 mx-auto rounded-pill" data-bs-theme="dark">
+        <nav class="navbar navbar-expand-xl" aria-label="Offcanvas navbar large">
+            <div class="container">
+                <a href="./index.html" class="navbar-brand me-auto">
+                    <img src="./assets/logo/logo.png" height="40" alt="logo">
+                </a>
+
+                <a href="#contact" class="d-none d-xl-inline order-last text-center rounded-pill nav-link py-2 px-4 text-body-emphasis text-primary-emphasis-hover bg-body bg-primary-subtle-hover border border-light border-primary-subtle-hover text-base fw-semibold">
+                    Contact us
+                </a>
+
+                <!-- Hamburger Menu -->
+                <button class="navbar-toggler order-last" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Offcanvas -->
+                <div id="offcanvasNavbar" class="offcanvas offcanvas-end rounded-start-0 rounded-start-sm-5" tabindex="-1" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header pt-6 pe-6 pb-5 ps-6">
+                        <h5 id="offcanvasNavbarLabel" class="offcanvas-title m-0">
+                            <a href="./index.html" class="navbar-brand">
+                                <img src="./assets/logo/logo.png" height="32" alt="logo">
+                            </a>
+                        </h5>
+
+                        <button class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#offcanvasNavbar" aria-label="Close" type="button"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav align-items-xl-center flex-grow-1 column-gap-xl-3 row-gap-6 row-gap-xl-2">
+                            <li class="nav-item ms-xl-auto">
+                                <a href="#home" class="rounded-3 nav-link px-4 text-body-emphasis text-primary-emphasis-hover bg-primary-subtle-hover border border-transparent border-primary-subtle-hover text-base fw-semibold">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="#process" class="rounded-3 nav-link px-4 text-body-emphasis text-primary-emphasis-hover bg-primary-subtle-hover border border-transparent border-primary-subtle-hover text-base fw-semibold">
+                                    Process
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="#benefits" class="rounded-3 nav-link px-4 text-body-emphasis text-primary-emphasis-hover bg-primary-subtle-hover border border-transparent border-primary-subtle-hover text-base fw-semibold">
+                                    Benefits
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="#reviews" class="rounded-3 nav-link px-4 text-body-emphasis text-primary-emphasis-hover bg-primary-subtle-hover border border-transparent border-primary-subtle-hover text-base fw-semibold">
+                                    Reviews
+                                </a>
+                            </li>
+
+                            <li class="nav-item me-xl-auto">
+                                <a href="#faqs" class="rounded-3 nav-link px-4 text-body-emphasis text-primary-emphasis-hover bg-primary-subtle-hover border border-transparent border-primary-subtle-hover text-base fw-semibold">
+                                    FAQs
+                                </a>
+                            </li>
+
+                            <li class="nav-item d-xl-none">
+                                <a href="#contact" class="text-center rounded-pill nav-link py-2 px-4 text-body-emphasis text-primary-emphasis-hover bg-body bg-primary-subtle-hover border border-light border-primary-subtle-hover text-base fw-semibold">
+                                    Contact us
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Header Body: Hero -->
+    <section id="home" class="min-vh-100 d-flex align-items-end overflow-hidden position-relative bg-body" data-bs-theme="dark">
+        <div class="overflow-hidden position-absolute z-0 top-0 end-0 bottom-0 start-0 bg-body mask-image mask-bottom mask-bottom-from-50 mask-bottom-to-100 mask-top mask-top-from-75">
+            <!-- Background image -->
+            <img src="./assets/img/bg/home1.jpeg" class="position-absolute z-0 top-0 h-100 w-100 object-fit-cover" alt="Home page">
+        </div>
+
+        <div class="w-100 pb-9 pt-12 z-1">
+            <div class="container pt-sm-12">
+                <div class="row gy-5 gx-xl-6">
+                    <div class="col-12 col-xxl-8">
+                        <div>
+                            <span class="px-4 py-3 text-body-emphasis text-base fw-semibold rounded-pill bg-dark bg-opacity-10 backdrop-filter backdrop-blur-sm border border-white border-opacity-50 text-shadow-xs" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                                Rest In Peace Cremations
+                            </span>
+                        </div>
+                        <!-- Heading -->
+                        <h1 class="m-0 mt-4 text-body-emphasis text-balance text-7xl leading-tight tracking-tight fw-semibold text-shadow-lg" data-aos-delay="100" data-aos="fade" data-aos-duration="3000">
+                            Affordable Direct Cremation Made Simple.
+                        </h1>
+                    </div>
+                    <div class="col-12 col-xxl-4 d-flex flex-column justify-content-center">
+                        <!-- Description paragraph -->
+                        <p class="m-0 text-body text-pretty text-lg leading-7 fw-medium text-shadow-lg max-w-2xl" data-aos-delay="200" data-aos="fade" data-aos-duration="3000">
+                            RIP Cremations helps families connect with licensed Michigan funeral homes for direct cremation services starting at $1,100.
+                        </p>
+
+                        <!-- Call To Action -->
+                        <div class="mt-5" data-aos-delay="300" data-aos="fade" data-aos-duration="3000">
+                            <a href="#contact" class="btn btn-lg btn-primary text-lg fw-semibold px-6 rounded-pill transition ease-in-out delay-150 duration-1000 transform scale-125-hover">
+                                Connect With a Licensed Provider
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Benefits -->
+    <section id="benefits" class="overflow-hidden position-relative py-9 py-sm-10 py-xl-11 bg-body border-top rounded-top-6 mt-n6 z-1">
+        <div class="container">
+            <div class="row gy-8 align-items-center justify-content-between">
+                <div class="col-12 col-xl-5 order-last">
+                    <div class="mx-auto max-w-2xl">
+                        <!-- Eyeball Heading -->
+                        <h2 class="m-0 text-primary-emphasis text-base leading-7 fw-semibold" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                            Why Choose Us?
+                        </h2>
+
+                        <!-- Subheading -->
+                        <p class="m-0 text-body-emphasis text-balance text-5xl leading-tight tracking-tight fw-semibold" data-aos-delay="100" data-aos="fade" data-aos-duration="3000">
+                            Compassionate Care You Can Trust.
+                        </p>
+
+                        <!-- Description paragraph -->
+                        <p class="m-0 mt-5 text-body text-pretty text-lg leading-8" data-aos-delay="200" data-aos="fade" data-aos-duration="3000">
+                            Families need reliable support without high-pressure sales. We ensure transparent pricing and fast connections to licensed Michigan providers who treat you with dignity while handling all necessary paperwork.
+                        </p>
+
+                        <ul class="p-0 m-0 mt-3 text-body row row-cols-1 gy-4 text-lg leading-8" data-aos-delay="300" data-aos="fade" data-aos-duration="3000">
+                            <li class="p-0 d-flex column-gap-4">
+                                <svg class="text-primary-emphasis" width="20" height="24" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"> <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /> </svg>
+
+                                Simple, affordable cremation options
+                            </li>
+
+                            <li class="p-0 d-flex column-gap-4">
+                                <svg class="text-primary-emphasis" width="20" height="24" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"> <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /> </svg>
+
+                                No pressure and no unnecessary upselling
+                            </li>
+
+                            <li class="p-0 d-flex column-gap-4">
+                                <svg class="text-primary-emphasis" width="20" height="24" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"> <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /> </svg>
+
+                                Fast connection to licensed Michigan providers
+                            </li>
+
+                            <li class="p-0 d-flex column-gap-4">
+                                <svg class="text-primary-emphasis" width="20" height="24" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"> <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /> </svg>
+
+                                Compassionate assistance when you need it most
+                            </li>
+
+                            <li class="p-0 d-flex column-gap-4">
+                                <svg class="text-primary-emphasis" width="20" height="24" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"> <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /> </svg>
+
+                                Transportation and paperwork handled by professionals
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-12 col-xl-6">
+                    <div class="mx-auto max-w-2xl">
+                        <div class="ratio ratio-1x1">
+                            <!-- Intro Landscape Image -->
+                            <img src="./assets/img/bg/home2.jpeg" class="object-fit-cover rounded-3 rounded-sm-4 rounded-xl-5 shadow-sm" alt="About intro">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 pt-sm-10 pt-xl-11">
+                <!-- Big Centered Landscape Image -->
+                <div class="ratio ratio-16x9">
+                    <img src="./assets/img/bg/home3.jpeg" class="object-fit-cover rounded-3 rounded-sm-4 rounded-xl-5" alt="About us presentation" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Process -->
+    <section id="process" class="overflow-hidden py-9 py-sm-10 py-xl-11 bg-body-tertiary border-top rounded-top-6">
+        <div class="container">
+            <div class="text-start text-sm-center text-xl-start">
+                <!-- Eyeball Heading -->
+                <h2 class="m-0 text-primary-emphasis text-base leading-7 fw-semibold" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                    How It Works?
+                </h2>
+
+                <div class="row gy-5 gx-xl-8">
+                    <div class="col-12 col-xl-6">
+                        <div class="max-w-2xl mx-sm-auto mx-xl-0" data-aos-delay="100" data-aos="fade" data-aos-duration="3000">
+                            <!-- Subheading -->
+                            <p class="m-0 text-body-emphasis text-balance text-5xl leading-tight tracking-tight fw-semibold">
+                                A Simple Three-Step Cremation Process.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-xl-6">
+                        <div class="max-w-2xl mx-sm-auto mx-xl-0" data-aos-delay="200" data-aos="fade" data-aos-duration="3000">
+                            <!-- Description paragraph -->
+                            <p class="m-0 text-body text-pretty text-lg leading-8">
+                                Navigating the cremation process does not need to be complicated. We quickly connect your family with a licensed Michigan funeral home that handles all necessary paperwork, transportation, and arrangements for you.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 pt-sm-9">
+                <div class="row row-cols-1 row-cols-xl-3 gy-8 gx-xl-7 justify-content-center justify-content-xl-between">
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Step Number: 1 -->
+                        <div class="max-w-xl mx-auto mx-xl-0 d-flex flex-column h-100">
+                            <div class="position-relative bg-body rounded-3 overflow-hidden" data-bs-theme="dark">
+                                <div class="ratio py-12 bg-body-tertiary mask-image mask-bottom mask-bottom-from-50">
+                                    <img class="object-fit-cover" src="./assets/img/bg/home4.jpeg" alt="Canvas Weekender Bag" loading="lazy">
+                                </div>
+                                <div class="position-absolute bottom-0 ms-6 mb-5 text-body-emphasis text-xl fw-semibold">Step: 1</div>
+                            </div>
+
+                            <div class="mt-4 p-6 bg-body rounded-3 rounded-sm-4 shadow-sm border flex-grow-1" data-bs-theme="dark">
+                                <!-- Step Title -->
+                                <h3 class="m-0 text-body-emphasis text-balance text-lg leading-6 fw-semibold">
+                                    Contact RIP Cremations
+                                </h3>
+
+                                <!-- Step Short Description -->
+                                <p class="m-0 mt-4 text-body-tertiary text-pretty text-base leading-7">
+                                    Call us 24/7 or submit your details online to get immediate assistance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col" data-aos-delay="200" data-aos="fade" data-aos-duration="3000">
+                        <!-- Step Number: 2 -->
+                        <div class="max-w-xl mx-auto mx-xl-0 d-flex flex-column h-100">
+                            <div class="position-relative bg-body rounded-3 overflow-hidden" data-bs-theme="dark">
+                                <div class="ratio py-12 bg-body-tertiary mask-image mask-bottom mask-bottom-from-50">
+                                    <img class="object-fit-cover" src="./assets/img/bg/home5.jpeg" alt="Canvas Weekender Bag" loading="lazy">
+                                </div>
+                                <div class="position-absolute bottom-0 ms-6 mb-5 text-body-emphasis text-xl fw-semibold">Step: 2</div>
+                            </div>
+
+                            <div class="mt-4 p-6 bg-body rounded-3 rounded-sm-4 shadow-sm border flex-grow-1" data-bs-theme="dark">
+                                <!-- Step Title -->
+                                <h3 class="m-0 text-body-emphasis text-balance text-lg leading-6 fw-semibold">
+                                    Connect With a Licensed Provider
+                                </h3>
+
+                                <!-- Step Short Description -->
+                                <p class="m-0 mt-4 text-body-tertiary text-pretty text-base leading-7">
+                                    We quickly connect your family with a trusted, licensed Michigan provider.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col" data-aos-delay="400" data-aos="fade" data-aos-duration="3000">
+                        <!-- Step Number: 3 -->
+                        <div class="max-w-xl mx-auto mx-xl-0 d-flex flex-column h-100">
+                            <div class="position-relative bg-body rounded-3 overflow-hidden" data-bs-theme="dark">
+                                <div class="ratio py-12 bg-body-tertiary mask-image mask-bottom mask-bottom-from-50">
+                                    <img class="object-fit-cover" src="./assets/img/bg/home6.jpeg" alt="Canvas Weekender Bag" loading="lazy">
+                                </div>
+                                <div class="position-absolute bottom-0 ms-6 mb-5 text-body-emphasis text-xl fw-semibold">Step: 3</div>
+                            </div>
+
+                            <div class="mt-4 p-6 bg-body rounded-3 rounded-sm-4 shadow-sm border flex-grow-1" data-bs-theme="dark">
+                                <!-- Step Title -->
+                                <h3 class="m-0 text-body-emphasis text-balance text-lg leading-6 fw-semibold">
+                                    Receive Professional Care
+                                </h3>
+
+                                <!-- Step Short Description -->
+                                <p class="m-0 mt-4 text-body-tertiary text-pretty text-base leading-7">
+                                    The provider handles all transportation, paperwork, and cremation with care.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>      
+    </section>
+
+
+    <!-- Reviews -->
+    <section id="reviews" class="overflow-hidden position-relative pt-9 pt-sm-10 pt-xl-11 pb-11 border-top rounded-top-6" data-bs-theme="dark">
+        <!-- Background color -->
+        <div class="position-absolute z-n1 top-0 end-0 bottom-0 start-0 bg-body"></div>
+
+        <div class="container">
+            <div id="carouselExampleIndicators" class="carousel slide pb-8">
+                <!-- Carousel Indicators -->
+                <div class="carousel-indicators mb-n2">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="mx-auto max-w-3xl text-center">
+                            <!-- Client's reviews: 1 -->
+                            <div class="d-flex align-items-center justify-content-center column-gap-1">
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                            </div>
+
+                            <figure class="m-0 mt-7">
+                                <blockquote class="text-body-emphasis text-pretty text-2xl leading-9 fw-semibold">
+                                    <!-- Client Review: Add the client's review text here -->
+                                    <p class="m-0">
+                                        “Losing my father was incredibly difficult, but RIP Cremations made the process very simple. They connected us with a wonderful local provider quickly and handled everything.”
+                                    </p>
+                                </blockquote>
+
+                                <figcaption class="m-0 mt-7">
+                                    <!-- Client's Photoshoot -->
+                                    <img src="./assets/img/clients-photoshoot/member1.jpeg" class="rounded-circle border" width="40" height="40" alt="Client's Photoshoot" loading="lazy">
+
+                                    <div class="mt-4 d-flex align-items-center justify-content-center text-base">
+                                        <!-- Client's Name -->
+                                        <h6 class="m-0 text-body-emphasis fw-semibold">
+                                            David Mitchell
+                                        </h6>
+
+                                        <svg viewBox="0 0 2 2" width="3" height="3" aria-hidden="true" class="mx-3 text-body-emphasis" fill="currentColor"> <circle cx="1" cy="1" r="1" /> </svg>
+
+                                        <!-- Client's Profession -->
+                                        <div class="text-body">
+                                            School Teacher
+                                        </div>
+                                    </div>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="mx-auto max-w-3xl text-center">
+                            <!-- Client's reviews: 2 -->
+                            <div class="d-flex align-items-center justify-content-center column-gap-1">
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                            </div>
+
+                            <figure class="m-0 mt-7">
+                                <blockquote class="text-body-emphasis text-pretty text-2xl leading-9 fw-semibold">
+                                    <!-- Client Review: Add the client's review text here -->
+                                    <p class="m-0">
+                                        “I was overwhelmed by funeral costs until I found this service. They quickly linked our family to a licensed Michigan provider. The compassion and transparency meant everything.”
+                                    </p>
+                                </blockquote>
+
+                                <figcaption class="m-0 mt-7">
+                                    <!-- Client's Photoshoot -->
+                                    <img src="./assets/img/clients-photoshoot/member2.jpeg" class="rounded-circle border" width="40" height="40" alt="Client's Photoshoot" loading="lazy">
+
+                                    <div class="mt-4 d-flex align-items-center justify-content-center text-base">
+                                        <!-- Client's Name -->
+                                        <h6 class="m-0 text-body-emphasis fw-semibold">
+                                            Sarah Jenkins
+                                        </h6>
+
+                                        <svg viewBox="0 0 2 2" width="3" height="3" aria-hidden="true" class="mx-3 text-body-emphasis" fill="currentColor"> <circle cx="1" cy="1" r="1" /> </svg>
+
+                                        <!-- Client's Profession -->
+                                        <div class="text-body">
+                                            Registered Nurse
+                                        </div>
+                                    </div>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="mx-auto max-w-3xl text-center">
+                            <!-- Client's reviews: 3 -->
+                            <div class="d-flex align-items-center justify-content-center column-gap-1">
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                                <svg class="text-warning" width="20" height="20" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"> <path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd" /> </svg>
+                            </div>
+
+                            <figure class="m-0 mt-7">
+                                <blockquote class="text-body-emphasis text-pretty text-2xl leading-9 fw-semibold">
+                                    <!-- Client Review: Add the client's review text here -->
+                                    <p class="m-0">
+                                        “Getting immediate assistance during such a painful time was a true blessing. The clear pricing and fast connection to a respectful funeral home took away so much of our stress.”
+                                    </p>
+                                </blockquote>
+
+                                <figcaption class="m-0 mt-7">
+                                    <!-- Client's Photoshoot -->
+                                    <img src="./assets/img/clients-photoshoot/member3.jpeg" class="rounded-circle border" width="40" height="40" alt="Client's Photoshoot" loading="lazy">
+
+                                    <div class="mt-4 d-flex align-items-center justify-content-center text-base">
+                                        <!-- Client's Name -->
+                                        <h6 class="m-0 text-body-emphasis fw-semibold">
+                                            Marcus Thorne
+                                        </h6>
+
+                                        <svg viewBox="0 0 2 2" width="3" height="3" aria-hidden="true" class="mx-3 text-body-emphasis" fill="currentColor"> <circle cx="1" cy="1" r="1" /> </svg>
+
+                                        <!-- Client's Profession -->
+                                        <div class="text-body">
+                                            Business Owner
+                                        </div>
+                                    </div>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Control Previous -->
+                <button class="carousel-control-prev d-none d-xl-inline" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon rtl-flip" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <!-- Carousel Control Next -->
+                <button class="carousel-control-next d-none d-xl-inline" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon rtl-flip" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Stats -->
+    <section id="stats" class="overflow-hidden position-relative pt-9 pt-sm-10 pt-xl-11 pb-11 border-top rounded-top-6 mt-n6" data-bs-theme="dark">
+        <!-- Background color -->
+        <div class="position-absolute z-n1 top-0 end-0 bottom-0 start-0 bg-body-tertiary"></div>
+
+        <div class="container">
+            <div class="max-w-2xl">
+                <!-- Eyeball Heading -->
+                <h2 class="m-0 text-primary-emphasis text-base leading-7 fw-semibold">
+                    By The Numbers
+                </h2>
+
+                <!-- Subheading -->
+                <div class="m-0 text-body-emphasis text-balance text-5xl leading-tight tracking-tight fw-semibold">
+                    Transparent Pricing And Fast Service.
+                </div>
+
+                <!-- Description paragraph -->
+                <p class="m-0 mt-5 text-body text-pretty text-lg leading-8">
+                    We provide immediate assistance when you need it most. Our streamlined process ensures you connect with affordable, professional care without any hidden delays.
+                </p>
+            </div>
+
+            <div class="pt-8 pt-sm-9">
+                <dl class="m-0 d-flex flex-column flex-xl-row overflow-hidden rounded-3 gap-5">
+                    <div class="col m-0 p-6 bg-body rounded-3 d-flex flex-column-reverse text-center" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Title -->
+                        <dt class="text-body text-sm leading-6 fw-semibold">
+                            Our Starting Price
+                        </dt>
+
+                        <!-- Title's Data -->
+                        <dd class="m-0 text-body-emphasis text-3xl tracking-tight fw-semibold">
+                            $1,100
+                        </dd>
+                    </div>
+
+                    <div class="col m-0 p-6 bg-body rounded-3 d-flex flex-column-reverse text-center" data-aos-delay="200" data-aos="fade" data-aos-duration="3000">
+                        <!-- Title -->
+                        <dt class="text-body text-sm leading-6 fw-semibold">
+                            Average MI Cost
+                        </dt>
+
+                        <!-- Title's Data -->
+                        <dd class="m-0 text-body-emphasis text-3xl tracking-tight fw-semibold">
+                            $2,264
+                        </dd>
+                    </div>
+
+                    <div class="col m-0 p-6 bg-body rounded-3 d-flex flex-column-reverse text-center" data-aos-delay="400" data-aos="fade" data-aos-duration="3000">
+                        <!-- Title -->
+                        <dt class="text-body text-sm leading-6 fw-semibold">
+                            Availability
+                        </dt>
+
+                        <!-- Title's Data -->
+                        <dd class="m-0 text-body-emphasis text-3xl tracking-tight fw-semibold">
+                            24/7 Support
+                        </dd>
+                    </div>
+
+                    <div class="col m-0 p-6 bg-body rounded-3 d-flex flex-column-reverse text-center" data-aos-delay="600" data-aos="fade" data-aos-duration="3000">
+                        <!-- Title -->
+                        <dt class="text-body text-sm leading-6 fw-semibold">
+                            Connection Speed
+                        </dt>
+
+                        <!-- Title's Data -->
+                        <dd class="m-0 text-body-emphasis text-3xl tracking-tight fw-semibold">
+                            Under 60 Sec
+                        </dd>
+                    </div>      
+                </dl>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQs -->
+    <section id="faqs" class="overflow-hidden position-relative py-9 py-sm-10 py-xl-11 border-top rounded-top-6 mt-n6" data-bs-theme="dark">
+        <!-- Background color -->
+        <div class="position-absolute z-n1 top-0 end-0 bottom-0 start-0 bg-body"></div>
+
+        <div class="container">
+            <!-- Eyeball Heading -->
+            <h2 class="m-0 text-primary-emphasis text-base leading-7 fw-semibold" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                Frequently Asked Questions
+            </h2>
+
+            <div class="row gy-5 gx-xl-8">
+                <div class="col-12 col-xl-6">
+                    <div class="max-w-2xl" data-aos-delay="100" data-aos="fade" data-aos-duration="3000">
+                        <!-- Subheading -->
+                        <p class="m-0 text-body-emphasis text-balance text-5xl leading-tight tracking-tight fw-semibold">
+                            Common Questions About Our Service.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-xl-6">
+                    <div class="max-w-2xl" data-aos-delay="200" data-aos="fade" data-aos-duration="3000">
+                        <!-- Description paragraph -->
+                        <p class="m-0 text-body text-pretty text-lg leading-8">
+                            We understand you may have questions during this difficult time. Review our frequently asked questions to learn more about our simple process, transparent pricing, and trusted Michigan providers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="m-0 pt-8 pt-sm-9">
+                <dl class="row row-cols-1 row-cols-lg-2 gx-xl-8 gy-7 gy-sm-8">
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Question -->
+                        <dt class="text-body-emphasis text-pretty text-base leading-7 fw-semibold">
+                            What is the exact starting cost for a Michigan cremation?
+                        </dt>
+
+                        <!-- Answer -->
+                        <dd class="m-0 mt-2 text-body-tertiary text-pretty text-base leading-7">
+                            Direct cremation services start at $1,100. This affordable rate ensures your family receives professional and dignified care without any hidden fees, surprise charges, or unexpected financial costs in this difficult time.
+                        </dd>
+                    </div>
+
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Question -->
+                        <dt class="text-body-emphasis text-pretty text-base leading-7 fw-semibold">
+                            Are these cremation services performed by your own staff?
+                        </dt>
+
+                        <!-- Answer -->
+                        <dd class="m-0 mt-2 text-body-tertiary text-pretty text-base leading-7">
+                            We are a referral coordination service. We do not perform the cremations directly. Instead, we rapidly connect your family to independently licensed Michigan funeral establishments that will provide all the physical care.
+                        </dd>
+                    </div>
+
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Question -->
+                        <dt class="text-body-emphasis text-pretty text-base leading-7 fw-semibold">
+                            What specific items are included in the starting pricing?
+                        </dt>
+
+                        <!-- Answer -->
+                        <dd class="m-0 mt-2 text-body-tertiary text-pretty text-base leading-7">
+                            The $1,100 starting rate covers the essential direct cremation process. This includes transportation of the deceased, handling the required legal paperwork, and the professional cremation services provided to your family.
+                        </dd>
+                    </div>
+
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Question -->
+                        <dt class="text-body-emphasis text-pretty text-base leading-7 fw-semibold">
+                            How fast will the funeral home contact us after the form?
+                        </dt>
+
+                        <!-- Answer -->
+                        <dd class="m-0 mt-2 text-body-tertiary text-pretty text-base leading-7">
+                            We use an automated notification system to prevent delays. Once you submit the intake form, the assigned funeral home receives an instant alert and will reach out to your family directly within just a few short minutes.
+                        </dd>
+                    </div>
+
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Question -->
+                        <dt class="text-body-emphasis text-pretty text-base leading-7 fw-semibold">
+                            Will the licensed provider pressure us to buy any extras?
+                        </dt>
+
+                        <!-- Answer -->
+                        <dd class="m-0 mt-2 text-body-tertiary text-pretty text-base leading-7">
+                            No. We provide compassionate care without high-pressure sales tactics. Our licensed partners are fully committed to honoring your wishes without ever pushing any unnecessary upselling services onto your grieving family.
+                        </dd>
+                    </div>
+
+                    <div class="col" data-aos-delay="0" data-aos="fade" data-aos-duration="3000">
+                        <!-- Question -->
+                        <dt class="text-body-emphasis text-pretty text-base leading-7 fw-semibold">
+                            Do you provide these cremation services outside Michigan?
+                        </dt>
+
+                        <!-- Answer -->
+                        <dd class="m-0 mt-2 text-body-tertiary text-pretty text-base leading-7">
+                            Currently, our marketing and referral coordination network is limited to the state of Michigan. We only connect families with funeral homes and providers that hold valid, active licenses within the Michigan jurisdiction.
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Us -->
+    <section id="contact" class="overflow-hidden position-relative py-9 py-sm-10 py-xl-11 border-top rounded-top-6 mt-n6 z-1 bg-body">
+        <div class="container">
+            <div class="row gy-7 gx-sm-7 justify-content-between">
+                <div class="col-12 col-xl-6 col-xxl-5">
+                    <div class="max-w-xl mx-auto mx-xl-0">
+                        <!-- Eyeball Heading -->
+                        <h2 class="m-0 text-primary-emphasis text-base leading-7 fw-semibold">
+                            Get Immediate Assistance
+                        </h2>
+
+                        <!-- Description paragraph -->
+                        <p class="m-0 text-body-emphasis text-balance text-5xl leading-tight tracking-tight fw-semibold">
+                            Available 24/7 For Immediate Support.
+                        </p>
+                    </div>
+
+                    <div class="max-w-xl mx-auto mx-xl-0 pt-8">
+                        <form class="row gy-6 gx-sm-6 needs-validation" id="contactForm" novalidate>
+                            <div class="col-12 col-md-6">
+                                <label for="fullNameContactForm" class="form-label">
+                                    Full name
+                                    <span class="text-danger-emphasis"> * </span>
+                                </label>
+
+                                <input type="text" class="form-control" name="fullNameContactForm" id="fullNameContactForm" required>
+                                
+                                <div class="invalid-feedback text-xs">
+                                    Please enter your full name.
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="emailAddressContactForm" class="form-label">
+                                    Email address
+                                    <span class="text-danger-emphasis"> * </span>
+                                </label>
+                                
+                                <input type="email" class="form-control" name="emailAddressContactForm" id="emailAddressContactForm" required>
+                                
+                                <div class="invalid-feedback text-xs">
+                                    Please enter your email address.
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="phoneNumberContactForm" class="form-label">
+                                    Phone number
+                                    <span class="text-danger-emphasis"> * </span>
+                                </label>
+                               
+                                <input type="text" class="form-control" name="phoneNumberContactForm" id="phoneNumberContactForm" required>
+                                
+                                <div class="invalid-feedback text-xs">
+                                    Please enter your phone number.
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="messageSubjectContactForm" class="form-label">
+                                    Subject
+                                    <span class="text-danger-emphasis"> * </span>
+                                </label>
+                                
+                                <input type="text" class="form-control" name="messageSubjectContactForm" id="messageSubjectContactForm" required>
+                                
+                                <div class="invalid-feedback text-xs">
+                                    Please enter a subject for your message.
+                                </div>
+                            </div>
+
+                            <div class="col-12 max-w-sm">
+                                <label for="PickUpLocationContactForm" class="form-label">
+                                    Pick-up Location
+                                    <span class="text-danger-emphasis"> * </span>
+                                </label>
+                                
+                                <input type="text" class="form-control" name="PickUpLocationContactForm" id="PickUpLocationContactForm" required>
+                                
+                                <div class="invalid-feedback text-xs">
+                                    Please enter a subject for your message.
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="messageContentContactForm" class="form-label">
+                                    Your message
+                                    <span class="text-danger-emphasis"> * </span>
+                                </label>
+                                
+                                <textarea class="form-control" name="messageContentContactForm" id="messageContentContactForm" rows="4" required></textarea>
+                                
+                                <div class="invalid-feedback text-xs">
+                                    Please enter a message.
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="pt-2">
+                                    <button type="submit" class="btn btn-lg btn-primary text-center w-100 rounded-pill" id="submitMessageButtonContactForm">
+                                        Send message
+                                    </button>
+                                </div>
+
+                                <p class="m-0 mt-4 text-body-secondary text-xs leading-6 text-center">
+                                    By submitting this form, I agree to the
+                                    <a href="javascript:;" class="text-decoration-none fw-semibold">privacy policy</a>.
+                                </p>
+
+                                <!-- Alert message  -->
+                                <div id="alertMessageContactForm"></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-12 col-xl-6 col-xxl-6 d-none d-xl-block">
+                    <div class="h-100 max-h-3xl position-relative">
+                        <img src="./assets/img/bg/home7.jpeg" class="position-absolute w-100 h-100 z-n1 object-fit-cover rounded-3 rounded-sm-4 rounded-xl-5 shadow-sm" loading="lazy" alt="Contact's home page">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="overflow-hidden position-relative py-8 py-sm-9 py-xl-10 border-top rounded-top-6" data-bs-theme="dark">
+        <!-- Background color -->
+        <div class="position-absolute z-n1 top-0 end-0 bottom-0 start-0 bg-body"></div>
+
+        <div class="container">
+            <div class="row gy-8 gx-sm-6 pb-6 justify-content-between">
+                <div class="col-12 col-xl-4">
+                    <a href="./index.html" class="d-inline-flex align-items-center text-decoration-none">
+                        <img src="./assets/logo/logo.png" height="36" alt="logo" loading="lazy">
+                    </a>
+
+                    <p class="m-0 mt-6 text-body text-pretty text-sm leading-6 max-w-lg">
+                        RIP Cremations connects Michigan families with licensed funeral providers for affordable and dignified direct cremation services when you need them most.
+                    </p>
+                </div>
+
+                <div class="col-12 col-xl-6">
+                    <div class="row gy-8">
+                        <div class="col-6 col-sm-4">
+                            <h3 class="m-0 mb-5 text-body-emphasis text-sm leading-6 fw-semibold">
+                                Explore
+                            </h3>
+                            
+                            <ul class="m-0 nav flex-column row-gap-4">
+                                <li class="nav-item">
+                                    <a href="#home" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        Home
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="#process" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        Process
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="#contact" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        Contact
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6 col-sm-4">
+                            <h3 class="m-0 mb-5 text-body-emphasis text-sm leading-6 fw-semibold">
+                                Information
+                            </h3>
+                            
+                            <ul class="m-0 nav flex-column row-gap-4">
+                                <li class="nav-item">
+                                    <a href="#benefits" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        Benefits
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="#faqs" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        FAQs
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6 col-sm-4">
+                            <h3 class="m-0 mb-5 text-body-emphasis text-sm leading-6 fw-semibold">
+                                Credibility
+                            </h3>
+                            
+                            <ul class="m-0 nav flex-column row-gap-4">
+                                <li class="nav-item">
+                                    <a href="#reviews" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        Reviews
+                                    </a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="#stats" class="p-0 nav-link text-body-secondary text-body-emphasis-hover text-sm leading-6">
+                                        Stats
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-0 text-body-emphasis opacity-10">
+
+            <div class="pt-6 d-flex flex-column flex-md-row gap-6 justify-content-md-between align-items-md-center">
+                <p class="m-0 text-body-tertiary text-pretty text-xs leading-5 max-w-lg">
+                    © 
+                    <span class="current-year"></span>
+                    RIP Cremations, LLC, A Marketing Company. All rights reserved.
+                </p>
+
+                <div class="order-first order-md-last d-inline-flex row-gap-2 column-gap-5">
+                     <!-- instagram icon -->
+                    <a href="javascript:;" class="btn p-2 text-body text-body-emphasis-hover bg-body-tertiary bg-body-secondary-hover border border-body-secondary shadow-none rounded-circle">
+                        <span class="d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"> <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/> </svg>
+                        </span>
+                    </a>
+
+                    <!-- linkedIn icon -->
+                    <a href="javascript:;" class="btn p-2 text-body text-body-emphasis-hover bg-body-tertiary bg-body-secondary-hover border border-body-secondary shadow-none rounded-circle">
+                        <span class="d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 448 512"> <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/> </svg>
+                        </span>
+                    </a>
+
+                    <!-- xplatform icon -->
+                    <a href="javascript:;" class="btn p-2 text-body text-body-emphasis-hover bg-body-tertiary bg-body-secondary-hover border border-body-secondary shadow-none rounded-circle">
+                        <span class="d-flex justify-content-center align-items-center">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <g> <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path> </g> </svg>
+                        </span>
+                    </a>
+
+                    <!-- youtube icon -->
+                    <a href="javascript:;" class="btn p-2 text-body text-body-emphasis-hover bg-body-tertiary bg-body-secondary-hover border border-body-secondary shadow-none rounded-circle">
+                        <span class="d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"> <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.007 2.007 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31.4 31.4 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.007 2.007 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A99.788 99.788 0 0 1 7.858 2h.193zM6.4 5.209v4.818l4.157-2.408L6.4 5.209z"/> </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Back To Top Button -->
+    <button class="btn btn-primary btn-back-to-top rounded-circle justify-content-center align-items-center p-2 transition-all ease-in-out delay-150 duration-1000 transform scale-125-hover" type="button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-caret-up-fill" viewBox="0 0 16 16"> <path d="m7.247 4.86-4.796 5.481c-.566.647-.106 1.659.753 1.659h9.592a1 1 0 0 0 .753-1.659l-4.796-5.48a1 1 0 0 0-1.506 0z"/> </svg>
+    </button>
+
+
+
+    <!-- JavaScript Libraries for Enhanced Functionality -->
+    <!-- Bootstrap JavaScript: Bundle with Popper -->
+    <script src="./assets/libraries/bootstrap/bootstrap.bundle.min.js"></script>
+    <!-- AOS: Animate On Scroll Library -->
+    <script src="./assets/libraries/aos/aos.js"></script>
+    <!-- Custom JavaScript: General Scripts -->
+    <script src="./assets/js/scripts.js"></script>
+
+
+
+</body>
+</html>

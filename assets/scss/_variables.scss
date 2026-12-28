@@ -1,0 +1,463 @@
+
+@import "_color_palette";
+
+
+
+//  -----------------------------------------
+//  -----      For color variables      -----
+//  -----------------------------------------
+
+$blue:        $blue-500;
+$indigo:      $indigo-500;
+$purple:      $purple-500;
+$pink:        $pink-500;
+$red:         $red-500;
+$orange:      $orange-500;
+$yellow:      $yellow-500;
+$green:       $green-500;
+$teal:        $teal-500;
+$cyan:        $cyan-500;
+
+
+
+
+//  -----------------------------------------------
+//  -----      For theme color variables      -----
+//  -----------------------------------------------
+
+$primary:        $brand-600;
+$secondary:      $gray-600;
+$success:        $green-500;
+$info:           $cyan-500;
+$warning:        $yellow-500;
+$danger:         $red-500;
+$light:          $gray-200;
+$dark:           $gray-950;
+
+
+
+
+//  -----------------------------------------------------------------------------
+//  -----      For bg and text colors of the `<body>` in a light theme      -----
+//  -----------------------------------------------------------------------------
+
+$body-emphasis-color:       $gray-950;
+$body-color:                $gray-900;
+$body-secondary-color:      $gray-800;
+$body-tertiary-color:       $gray-700;
+
+$body-bg:                   $gray-50;
+$body-tertiary-bg:          $gray-100;
+$body-secondary-bg:         $gray-200;
+
+
+
+
+//  ----------------------------------------------------------------------------
+//  -----      For bg and text colors of the `<body>` in a dark theme      -----
+//  ----------------------------------------------------------------------------
+
+$body-emphasis-color-dark:       $gray-50;
+$body-color-dark:                $gray-100;
+$body-secondary-color-dark:      $gray-200;
+$body-tertiary-color-dark:       $gray-300;
+
+$body-bg-dark:                   $gray-950;
+$body-tertiary-bg-dark:          $gray-900;
+$body-secondary-bg-dark:         $gray-800;
+
+
+
+
+//  --------------------------------------------------------------
+//  -----      For text color emphasis in a light theme      -----
+//  --------------------------------------------------------------
+
+$primary-text-emphasis:        $brand-700;
+
+$secondary-text-emphasis:      $gray-950;
+$light-text-emphasis:          $gray-800;
+$dark-text-emphasis:           $gray-900;
+
+$success-text-emphasis:        $green-950;
+$info-text-emphasis:           $cyan-950;
+$warning-text-emphasis:        $yellow-950;
+$danger-text-emphasis:         $red-950;
+
+
+
+
+//  -------------------------------------------------------------
+//  -----      For text color emphasis in a dark theme      -----
+//  -------------------------------------------------------------
+
+$primary-text-emphasis-dark:        $brand-400;
+
+$secondary-text-emphasis-dark:      $gray-50;
+$light-text-emphasis-dark:          $gray-100;
+$dark-text-emphasis-dark:           $gray-300;
+
+$success-text-emphasis-dark:        $green-200;
+$info-text-emphasis-dark:           $cyan-200;
+$warning-text-emphasis-dark:        $yellow-200;
+$danger-text-emphasis-dark:         $red-200;
+
+
+
+
+//  ------------------------------------------------------------------
+//  -----      For background color subtle in a light theme      -----
+//  ------------------------------------------------------------------
+
+$primary-bg-subtle:        $brand-100;
+
+$secondary-bg-subtle:      $gray-300;
+$light-bg-subtle:          $gray-100;
+$dark-bg-subtle:           $gray-400;
+
+$success-bg-subtle:        $green-100;
+$info-bg-subtle:           $cyan-100;
+$warning-bg-subtle:        $yellow-100;
+$danger-bg-subtle:         $red-100;
+
+
+
+
+//  -----------------------------------------------------------------
+//  -----      For background color subtle in a dark theme      -----
+//  -----------------------------------------------------------------
+
+$primary-bg-subtle-dark:        $brand-950;
+
+$secondary-bg-subtle-dark:      $gray-700;
+$light-bg-subtle-dark:          $gray-800;
+$dark-bg-subtle-dark:           $gray-900;
+
+$success-bg-subtle-dark:        $green-950;
+$info-bg-subtle-dark:           $cyan-950;
+$warning-bg-subtle-dark:        $yellow-950;
+$danger-bg-subtle-dark:         $red-950;
+
+
+
+
+//  -------------------------------------------------------
+//  -----      For border color in a light theme      -----
+//  -------------------------------------------------------
+
+$border-color:                  $gray-300;
+$border-color-translucent:      $border-color;
+
+
+
+
+//  ------------------------------------------------------
+//  -----      For border color in a dark theme      -----
+//  ------------------------------------------------------
+
+$border-color-dark:                  $gray-700;
+$border-color-translucent-dark:      $border-color-dark;
+
+
+
+
+//  --------------------------------------------------------------
+//  -----      For border color subtle in a light theme      -----
+//  --------------------------------------------------------------
+
+$primary-border-subtle:        $brand-400;
+
+$secondary-border-subtle:      $gray-400;
+$light-border-subtle:          $gray-300;
+$dark-border-subtle:           $gray-500;
+
+$success-border-subtle:        $green-300;
+$info-border-subtle:           $cyan-300;
+$warning-border-subtle:        $yellow-300;
+$danger-border-subtle:         $red-300;
+
+
+
+
+//  -------------------------------------------------------------
+//  -----      For border color subtle in a dark theme      -----
+//  -------------------------------------------------------------
+
+$primary-border-subtle-dark:        $brand-600;
+
+$secondary-border-subtle-dark:      $gray-500;
+$light-border-subtle-dark:          $gray-600;
+$dark-border-subtle-dark:           $gray-700;
+
+$success-border-subtle-dark:        $green-800;
+$info-border-subtle-dark:           $cyan-800;
+$warning-border-subtle-dark:        $yellow-800;
+$danger-border-subtle-dark:         $red-800;
+
+
+
+
+//  -----------------------------------------------------
+//  -----      For link-color in a light theme      -----
+//  -----------------------------------------------------
+
+$link-color:            $primary-text-emphasis;
+$link-hover-color:      $brand-900;
+
+
+
+
+//  ----------------------------------------------------
+//  -----      For link-color in a dark theme      -----
+//  ----------------------------------------------------
+
+$link-color-dark:            $primary-text-emphasis-dark;
+$link-hover-color-dark:      $brand-300;
+
+
+
+
+//  ---------------------------------
+//  -----      For spacing      -----
+//  ---------------------------------
+
+$prefix:      bs-;
+$spacer:      1rem;
+
+$spacers: (
+	0: 0,
+	1: $spacer * .25,
+	2: $spacer * .5,
+	3: $spacer * .75,
+	4: $spacer,
+	5: $spacer * 1.5,
+	6: $spacer * 2,
+	7: $spacer * 3,
+	8: $spacer * 4,
+);
+
+$custom-spacers: (
+	9: $spacer * 6,
+	10: $spacer * 8,
+	11: $spacer * 10,
+	12: $spacer * 12,
+	// 13: $spacer * 16,
+	// 14: $spacer * 24,
+	// 15: $spacer * 32,
+	// 16: $spacer * 40,
+	// 17: $spacer * 48,
+);
+
+
+
+
+//  ---------------------------------
+//  -----      For rounded      -----
+//  ---------------------------------
+
+$custom-rounded: (
+	null: 0.375rem,
+	circle: 50%,
+	pill: 50rem,
+	0: 0rem,
+	1: 0.25rem,
+	2: 0.5rem,
+	3: 0.75rem,
+	4: 1rem,
+	5: 1.5rem,
+	6: 2rem,
+	7: 3rem,
+	8: 4rem,
+);
+
+
+
+
+//  ---------------------------------------------------------------------------
+//  -----      For shared global variables between buttons and forms      -----
+//  ---------------------------------------------------------------------------
+
+$input-btn-line-height:       1.43;
+
+$input-btn-padding-y-sm:      .25rem;
+$input-btn-padding-x-sm:      .5rem;
+$input-btn-font-size-sm:      .75rem;
+
+$input-btn-padding-y:         .625rem;
+$input-btn-padding-x:         .875rem;
+$input-btn-font-size:         .875rem;
+
+$input-btn-padding-y-lg:      .75rem;
+$input-btn-padding-x-lg:      1rem;
+$input-btn-font-size-lg:      .875rem;
+
+$btn-font-weight:             600;
+$input-focus-border-color:    var(--#{$prefix}primary-text-emphasis);
+
+
+
+
+//  ---------------------------------------------------
+//  -----      For variables of form-control      -----
+//  ---------------------------------------------------
+
+$form-label-margin-bottom:              .6rem;
+$form-label-font-size:                  .875rem;
+$form-label-font-style:                 null;
+$form-label-font-weight:                600;
+$form-label-color:                      var(--#{$prefix}emphasis-color);
+
+
+
+
+//  ----------------------------------------------------------------------------------------------
+//  -----      Quickly modify global styling by enabling or disabling optional features      -----
+//  ----------------------------------------------------------------------------------------------
+
+$enable-shadows:               true;
+$enable-negative-margins:      true;
+
+
+
+
+//  ---------------------------------------------------
+//  -----      For carousel in a light theme      -----
+//  ---------------------------------------------------
+
+$carousel-control-color:            var(--#{$prefix}secondary-color);
+$carousel-indicator-active-bg:      $body-emphasis-color;
+
+
+
+
+//  --------------------------------------------------
+//  -----      For carousel in a dark theme      -----
+//  --------------------------------------------------
+
+$carousel-dark-indicator-active-bg:      $body-emphasis-color-dark;
+
+
+
+
+//  --------------------------------------
+//  -----      For close button      -----
+//  --------------------------------------
+
+$btn-close-opacity:            .90;
+$btn-close-hover-opacity:      1;
+
+
+
+
+//  -----------------------------------------------------------------------------------------
+//  -----      For defining the edge positioning anchors of the position utilities      -----
+//  -----------------------------------------------------------------------------------------
+
+$position-values: (
+	0: 0,
+	10: 10%,
+	25: 25%,
+	50: 50%,
+	75: 75%,
+	100: 100%
+);
+
+
+
+
+//  ------------------------------------
+//  -----      For box-shadow      -----
+//  ------------------------------------
+
+$box-shadow:            0 .5rem 1rem rgba($gray-950, .15);
+$box-shadow-sm:         0 .125rem .25rem rgba($gray-950, .075);
+$box-shadow-lg:         0 1rem 3rem rgba($gray-950, .175);
+$box-shadow-inset:      inset 0 1px 2px rgba($gray-950, .075);
+
+
+
+
+//  -----------------------------------
+//  -----      For component      -----
+//  -----------------------------------
+
+$component-active-color:      $white;
+$component-active-bg:         $primary;
+
+
+
+
+//  ------------------------------------
+//  -----      For focus-ring      -----
+//  ------------------------------------
+
+$focus-ring-width:           .25rem;
+$focus-ring-opacity:         .25;
+$focus-ring-color:           rgba(var(--#{$prefix}primary-text-emphasis-rgb), $focus-ring-opacity);
+$focus-ring-blur:            0;
+$focus-ring-box-shadow:      0 0 $focus-ring-blur $focus-ring-width $focus-ring-color;
+
+
+
+
+//  ------------------------------------------------------------------------
+//  -----      For navbar icon on light and dark (Hamburger Menu)      -----
+//  ------------------------------------------------------------------------
+
+$navbar-light-icon-color:      $body-color;
+$navbar-dark-icon-color:       $body-color-dark;
+
+
+
+
+//  ----------------------------------
+//  -----      For dropdown      -----
+//  ----------------------------------
+
+$dropdown-border-color:      var(--#{$prefix}border-color);
+$dropdown-divider-bg:        $dropdown-border-color;
+
+
+
+
+//  ----------------------------------------------------
+//  -----      For accordion in a light theme      -----
+//  ----------------------------------------------------
+
+$accordion-border-color:                   rgba(var(--#{$prefix}emphasis-color-rgb), 0.1);
+$accordion-button-color:                   var(--#{$prefix}emphasis-color);
+$accordion-button-active-bg:               transparent;
+$accordion-button-active-color:            var(--#{$prefix}emphasis-color);
+$accordion-icon-color:                     $gray-600;
+$accordion-icon-active-color:              $brand-600;
+$accordion-button-focus-border-color:      transparent;
+$accordion-button-focus-box-shadow:        none;
+$accordion-icon-width:                     1.75rem;
+$accordion-button-icon:                    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" fill="#{$accordion-icon-color}" viewBox="0 0 16 16"> <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/> </svg>');
+$accordion-button-active-icon:             url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" fill="#{$accordion-icon-active-color}" viewBox="0 0 16 16"> <path d="M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z"/> </svg>');
+
+
+
+
+//  ---------------------------------------------------
+//  -----      For accordion in a dark theme      -----
+//  ---------------------------------------------------
+
+$accordion-icon-color-dark:              $gray-400;
+$accordion-icon-active-color-dark:       $brand-500;
+$accordion-button-icon-dark:             url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" fill="#{$accordion-icon-color-dark}" viewBox="0 0 16 16"> <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/> </svg>');
+$accordion-button-active-icon-dark:      url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" fill="#{$accordion-icon-active-color-dark}" viewBox="0 0 16 16"> <path d="M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8z"/> </svg>');
+
+
+
+
+//  -------------------------------
+//  -----      For modal      -----
+//  -------------------------------
+
+$modal-fade-transform:            scale(.8);
+$modal-content-border-color:      var(--#{$prefix}border-color);
+
+
+
+
